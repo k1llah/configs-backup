@@ -1,0 +1,30 @@
+{
+    "bean": {
+        "_v": 0,
+        "addr": "212.237.219.146",
+        "flow": "xtls-rprx-vision",
+        "name": "k1llah-FI",
+        "pass": "2b0f69c6-35bd-401e-9046-ab30d04d3d0c",
+        "port": 443,
+        "stream": {
+            "ed_len": 0,
+            "insecure": false,
+            "mux_s": 0,
+            "net": "tcp",
+            "pbk": "zKAqmfuqcZfUE0DcLEQWfDAaSD14xayVHgtwzZ9X4WI",
+            "sec": "tls",
+            "sid": "d7e0e6d866a10717",
+            "sni": "www.ign.com",
+            "utls": "chrome"
+        }
+    },
+    "gid": 0,
+    "id": 1,
+    "report": "Latency: 55ms / Speed: 18.37MiB/s / In: 212.237.219.146 / Out: 212.237.219.146",
+    "traffic": {
+        "dl": 0,
+        "ul": 0
+    },
+    "type": "vless",
+    "yc": 55
+}

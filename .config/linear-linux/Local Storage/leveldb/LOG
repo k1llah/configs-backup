@@ -1,0 +1,6 @@
+2025/08/25-12:49:23.896 c45e Reusing MANIFEST /home/k1llah/.config/linear-linux/Local Storage/leveldb/MANIFEST-000001
+2025/08/25-12:49:23.928 c45e Recovering log #6
+2025/08/25-12:49:23.929 c45e Reusing old log /home/k1llah/.config/linear-linux/Local Storage/leveldb/000006.log 
+2025/08/25-12:50:24.792 c45f Level-0 table #10: started
+2025/08/25-12:50:24.797 c45f Level-0 table #10: 167062 bytes OK
+2025/08/25-12:50:24.800 c45f Delete type=0 #6

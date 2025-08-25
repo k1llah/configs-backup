@@ -1,0 +1,9 @@
+[Unit]
+Description=Блютуз работай нах
+
+[Service]
+ExecStart=/usr/local/bin/unblock-bluetooth.sh   # путь к программе
+Restart=always
+
+[Install]
+WantedBy=default.target

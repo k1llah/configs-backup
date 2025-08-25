@@ -1,0 +1,25 @@
+{
+    "bean": {
+        "_v": 0,
+        "addr": "45.150.32.146",
+        "method": "chacha20-ietf-poly1305",
+        "pass": "D3a3EM5xjRVs3y5jtVrh6u",
+        "port": 30436,
+        "stream": {
+            "ed_len": 0,
+            "insecure": false,
+            "mux_s": 0,
+            "net": "tcp"
+        },
+        "uot": 0
+    },
+    "gid": 0,
+    "id": 0,
+    "report": "Latency: 84ms / Speed: Error / In: 45.150.32.146 / Out: 2a12:5940:ac73::2",
+    "traffic": {
+        "dl": 30367315,
+        "ul": 4180426
+    },
+    "type": "shadowsocks",
+    "yc": 84
+}

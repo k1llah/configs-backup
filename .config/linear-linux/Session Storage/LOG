@@ -1,0 +1,18 @@
+2025/08/25-12:49:24.792 c45e Reusing MANIFEST /home/k1llah/.config/linear-linux/Session Storage/MANIFEST-000001
+2025/08/25-12:49:24.792 c45e Recovering log #33
+2025/08/25-12:49:24.793 c45e Reusing old log /home/k1llah/.config/linear-linux/Session Storage/000033.log 
+2025/08/25-12:51:24.794 c45f Level-0 table #37: started
+2025/08/25-12:51:24.796 c45f Level-0 table #37: 23241 bytes OK
+2025/08/25-12:51:24.799 c45f Delete type=0 #33
+2025/08/25-12:51:24.799 c45f Compacting 4@0 + 1@1 files
+2025/08/25-12:51:24.803 c45f Generated table #38@0: 107 keys, 34644 bytes
+2025/08/25-12:51:24.803 c45f Compacted 4@0 + 1@1 files => 34644 bytes
+2025/08/25-12:51:24.805 c45f compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/25-12:51:24.805 c45f Delete type=2 #37
+2025/08/25-12:51:24.806 c45f Delete type=2 #34
+2025/08/25-12:51:24.806 c45f Delete type=2 #30
+2025/08/25-12:51:24.806 c45f Delete type=2 #32
+2025/08/25-12:51:24.806 c45f Delete type=2 #28
+2025/08/25-12:53:24.795 c45f Level-0 table #40: started
+2025/08/25-12:53:24.851 c45f Level-0 table #40: 19262 bytes OK
+2025/08/25-12:53:24.854 c45f Delete type=0 #36

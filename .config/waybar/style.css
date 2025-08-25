@@ -1,0 +1,155 @@
+@import "mocha.css";
+@define-color transparent-bg rgba(24, 24, 37, 0);
+@define-color module-bg rgba(49, 50, 68, 0.7);
+@define-color normal @pink;
+@define-color warning @yellow;
+@define-color critical @red;
+* {
+  font-family: "FiraCode Nerd Font";
+  font-size: 13px;
+  font-weight: bold;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  box-shadow: none;
+  text-shadow: none;
+} /* Main bar keyframes */ /* {{{ */ /* Keyframes for main bar criticals */
+@keyframes blink-critical-text {
+  to {
+    color: @warning;
+  }
+} /* }}} */
+window#waybar {
+  background: @transparent-bg;
+  border-radius: 8px;
+}
+window#waybar.main .modules-left,
+window#waybar.main .modules-center,
+window#waybar.main .modules-right {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+#pill {
+  color: @text;
+  margin: 4px 4px;
+  background-color: @module-bg;
+  border-radius: 25px;
+}
+#pill.power {
+  border-radius: 50%;
+  padding: 0px 17px 0px 15px;
+}
+#tray,
+#workspaces,
+#pulseaudio,
+#custom-mic,
+#cpu,
+#memory,
+#temperature,
+#network,
+#bluetooth,
+#power-profiles-daemon,
+#clock,
+#custom-r_border,
+#custom-l_border {
+  color: @text;
+  background: @module-bg;
+  margin: 4px 0px 4px 0px;
+  padding: 0px 4px;
+}
+#custom-r_border {
+  border-radius: 0px 30px 30px 0px;
+  margin-right: 4px;
+  padding-right: 4px;
+}
+#custom-l_border {
+  border-radius: 30px 0px 0px 30px;
+  margin-left: 4px;
+  padding-left: 4px;
+} /* Modules color */ /* {{{ */
+#custom-mic,
+#pulseaudio {
+  color: #afeeee;
+}
+#custom-mic.muted,
+#pulseaudio.output.muted,
+#pulseaudio.input.source-muted {
+  color: @subtext0;
+}
+#custom-mic.inactive {
+  color: @overlay0;
+}
+#cpu,
+#memory,
+#temperature {
+  color: @normal;
+}
+#bluetooth {
+  color: @blue;
+}
+#bluetooth.disabled {
+  color: @overlay0;
+}
+#network {
+  color: @green;
+}
+
+#language {
+  background: @module-bg;
+  font-weight: bold;
+  margin: 4px 0px 4px 0px;
+  padding: 0px 8px 0px 8px;
+  color: @text;
+}
+#custom-power {
+  color: @red;
+  padding: 5px;
+} /* Modules critical */ /* {{{ */
+#waybar.main #cpu.critical,
+#waybar.main #memory.ram.critical,
+#waybar.main #temperature.critical {
+  color: @surface2;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-name: blink-critical-text;
+  animation-duration: 1s;
+  animation-timing-function: steps(15);
+} /* }}} */
+#taskbar {
+  border-radius: 25px;
+} /* Taskbar */ /* {{{ */
+#taskbar button {
+  padding: 5px 15px 5px 15px;
+  border-radius: 50%;
+  background-color: transparent;
+}
+#taskbar button.active {
+  background-color: @surface2;
+  transition: all 0.3s linear;
+} /* }}} */ /* Workspace */ /* {{{ */
+#workspaces {
+  border-radius: 25px;
+  animation: tb_active 20s ease-in-out 1;
+  transition: all 0.4s cubic-bezier(0.55, -0.68, 0.48, 1.682);
+}
+#workspaces button {
+  font-size: 18px;
+  padding: 10px 10px;
+  margin: 6px 6px;
+  border-radius: 50%;
+  transition: all 0.2s linear;
+  opacity: 0.8;
+}
+#workspaces button.active {
+  color: #483d8b;
+  background: #b0c4de;
+  transition: all 0.1s linear;
+  opacity: 1;
+}
+#workspaces button:hover {
+  color: #483d8b;
+  background: #b0c4de;
+  opacity: 0.7;
+} /* }}} */

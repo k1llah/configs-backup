@@ -1,0 +1,29 @@
+{
+    "bean": {
+        "_v": 0,
+        "addr": "212.69.85.239",
+        "flow": "xtls-rprx-vision",
+        "name": "k1lla-nl",
+        "pass": "1aa2b625-34b3-476a-8886-4b6dc39c9b6c",
+        "port": 443,
+        "stream": {
+            "ed_len": 0,
+            "insecure": false,
+            "mux_s": 0,
+            "net": "tcp",
+            "pbk": "bwz62hDE-ntz8S4AMto_J9kxvGnM06gtNGtAXR_xNGg",
+            "sec": "tls",
+            "sid": "ae0fd80135310b4b",
+            "sni": "www.ign.com",
+            "utls": "chrome"
+        }
+    },
+    "gid": 0,
+    "id": 3,
+    "traffic": {
+        "dl": 2266749409,
+        "ul": 159997190
+    },
+    "type": "vless",
+    "yc": 0
+}

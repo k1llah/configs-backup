@@ -1,0 +1,30 @@
+{
+    "bean": {
+        "_v": 0,
+        "addr": "77.83.87.226",
+        "flow": "xtls-rprx-vision",
+        "name": "NL ZDAROVE",
+        "pass": "911a3228-9a40-462e-b22b-33900b897e59",
+        "port": 443,
+        "stream": {
+            "ed_len": 0,
+            "insecure": false,
+            "mux_s": 0,
+            "net": "tcp",
+            "pbk": "1sKHyLiQAD5r7kGI6KYYRko9erNmRdW17lxa_dUnTm0",
+            "sec": "tls",
+            "sid": "b4e1b1add19a5404",
+            "sni": "www.cloudflare.com",
+            "utls": "chrome"
+        }
+    },
+    "gid": 0,
+    "id": 2,
+    "report": "Latency: 89ms / Speed: 11.72MiB/s / In: 77.83.87.226 / Out: 77.83.87.226",
+    "traffic": {
+        "dl": 977741839,
+        "ul": 486237437
+    },
+    "type": "vless",
+    "yc": 89
+}

@@ -1,0 +1,18 @@
+2025/08/21-12:21:26.102 a8c Reusing MANIFEST /home/k1llah/.config/linear-linux/IndexedDB/https_linear.app_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/21-12:21:26.103 a8c Recovering log #35
+2025/08/21-12:21:26.116 a8c Reusing old log /home/k1llah/.config/linear-linux/IndexedDB/https_linear.app_0.indexeddb.leveldb/000035.log 
+2025/08/21-12:21:28.708 a8c Level-0 table #43: started
+2025/08/21-12:21:28.720 a8c Level-0 table #43: 1425447 bytes OK
+2025/08/21-12:21:28.723 a8c Delete type=0 #35
+2025/08/21-12:21:31.529 a8c Compacting 1@1 + 4@2 files
+2025/08/21-12:21:31.546 a8c Generated table #44@1: 9674 keys, 2160860 bytes
+2025/08/21-12:21:31.564 a8c Generated table #45@1: 14739 keys, 2186299 bytes
+2025/08/21-12:21:31.581 a8c Generated table #46@1: 14940 keys, 2182570 bytes
+2025/08/21-12:21:31.602 a8c Generated table #47@1: 22628 keys, 1725550 bytes
+2025/08/21-12:21:31.602 a8c Compacted 1@1 + 4@2 files => 8255279 bytes
+2025/08/21-12:21:31.606 a8c compacted to: files[ 0 0 4 0 0 0 0 ]
+2025/08/21-12:21:31.606 a8c Delete type=2 #39
+2025/08/21-12:21:31.606 a8c Delete type=2 #37
+2025/08/21-12:21:31.606 a8c Delete type=2 #38
+2025/08/21-12:21:31.606 a8c Delete type=2 #43
+2025/08/21-12:21:31.606 a8c Delete type=2 #40

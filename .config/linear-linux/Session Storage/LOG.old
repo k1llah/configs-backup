@@ -1,0 +1,30 @@
+2025/08/21-12:21:24.830 a8b Reusing MANIFEST /home/k1llah/.config/linear-linux/Session Storage/MANIFEST-000001
+2025/08/21-12:21:24.831 a8b Recovering log #19
+2025/08/21-12:21:24.831 a8b Reusing old log /home/k1llah/.config/linear-linux/Session Storage/000019.log 
+2025/08/21-12:23:24.832 a8c Level-0 table #23: started
+2025/08/21-12:23:24.886 a8c Level-0 table #23: 17984 bytes OK
+2025/08/21-12:23:24.889 a8c Delete type=0 #19
+2025/08/21-12:26:35.507 a8b Level-0 table #25: started
+2025/08/21-12:26:35.510 a8b Level-0 table #25: 18796 bytes OK
+2025/08/21-12:26:35.513 a8b Delete type=0 #22
+2025/08/21-13:45:26.851 a8c Level-0 table #27: started
+2025/08/21-13:45:26.906 a8c Level-0 table #27: 23126 bytes OK
+2025/08/21-13:45:26.909 a8c Delete type=0 #24
+2025/08/21-13:45:26.909 a8c Compacting 4@0 + 1@1 files
+2025/08/21-13:45:26.911 a8c Generated table #28@0: 77 keys, 35775 bytes
+2025/08/21-13:45:26.911 a8c Compacted 4@0 + 1@1 files => 35775 bytes
+2025/08/21-13:45:26.914 a8c compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/21-13:45:26.914 a8c Delete type=2 #20
+2025/08/21-13:45:26.914 a8c Delete type=2 #23
+2025/08/21-13:45:26.914 a8c Delete type=2 #18
+2025/08/21-13:45:26.914 a8c Delete type=2 #25
+2025/08/21-13:45:26.914 a8c Delete type=2 #27
+2025/08/21-15:04:26.026 a8c Level-0 table #30: started
+2025/08/21-15:04:26.029 a8c Level-0 table #30: 17589 bytes OK
+2025/08/21-15:04:26.032 a8c Delete type=0 #26
+2025/08/21-15:29:19.518 a8c Level-0 table #32: started
+2025/08/21-15:29:19.572 a8c Level-0 table #32: 18230 bytes OK
+2025/08/21-15:29:19.575 a8c Delete type=0 #29
+2025/08/21-15:30:10.463 a8c Level-0 table #34: started
+2025/08/21-15:30:10.465 a8c Level-0 table #34: 16657 bytes OK
+2025/08/21-15:30:10.468 a8c Delete type=0 #31
